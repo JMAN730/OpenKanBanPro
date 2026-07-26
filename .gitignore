@@ -39,8 +39,8 @@ Desktop.ini
 !.vscode/settings.json
 
 
-# Local agent scratch noise
+# Local agent scratch noise (keep Wayfinder map/issues)
 .scratch/*.txt
-.scratch/tsc-errors.txt
+.scratch/*.json
 undefined/
 
