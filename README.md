@@ -1,66 +1,39 @@
 # Open Kanban
 
-Open Kanban is a secure, local-first desktop coordination system for
-human-readable Projects. Boards, Tickets, Members, Activity Entries, Sessions,
-Leases, and Conflicts remain portable files in a folder you control.
+Local-first desktop kanban. Your board lives in a folder of Markdown and JSON files on your machine.
 
-The application is an independently authored clean-room implementation with
-original branding and assets. It is not affiliated with or endorsed by the
-vendor of any reference product.
+## Run it
 
-## Requirements
+**Requirements:** Node.js 24.14+, npm 11+, Windows or macOS.
 
-- Node.js 24.14 or newer
-- npm 11 or newer
-- Windows 10/11 or macOS for the v1 desktop target
+```bash
+git clone https://github.com/JMAN730/OpenKanBanPro.git
+cd OpenKanBanPro
+npm install
+npm start
+```
 
-The pinned upstream `node-pty` package supplies reviewed Node-API prebuilds for
-supported platforms, so a native compiler is not required for a normal install.
+That builds the app and opens the Electron window. From the launcher:
 
-## Development
+1. **Create project** — pick a folder and name, or  
+2. **Open project** — choose an existing Open Kanban project folder, or  
+3. **Quick start** — try a temporary sample board
+
+## Develop with live reload
 
 ```bash
 npm install
 npm run dev
 ```
 
-Run the full local gate:
-
-```bash
-npm run verify
-npm run security:audit
-```
-
-Create a platform package:
+## Packaged app (optional)
 
 ```bash
 npm run package
-npm run make
 ```
 
-The companion command is available after build:
+Then launch the binary under `out/win-unpacked/` (Windows) or the equivalent macOS output.
 
-```bash
-node dist/cli/index.cjs --help
-```
+## License
 
-## Project data
-
-Canonical Project state is human-readable Markdown, YAML, JSON, and JSON Lines.
-Machine-local terminal state is excluded from version control. Always back up
-important Projects before testing prerelease builds.
-
-Session transcripts contain raw terminal input and output and may contain
-secrets. Open Kanban does not silently redact transcript content.
-
-## Documentation
-
-- [Domain language](CONTEXT.md)
-- [Architecture](outputs/clean-room-architecture.md)
-- [Project format](outputs/project-file-format-spec.md)
-- [Security boundaries](outputs/privileged-boundaries-spec.md)
-- [Clean-room policy](outputs/clean-room-policy.md)
-- [Contributing](CONTRIBUTING.md)
-- [Security reporting](SECURITY.md)
-
-Open Kanban is licensed under the Apache License 2.0.
+Apache-2.0. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md) if you want to contribute or report a vulnerability.
