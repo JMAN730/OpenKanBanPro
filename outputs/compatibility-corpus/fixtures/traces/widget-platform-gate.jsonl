@@ -1,0 +1,4 @@
+{"t":1,"action":"widget.isSupported","args":{"platform":"darwin","packaged":true,"extensionVerified":true,"entitlementVerified":true},"expect":{"status":"ok","observable":{"supported":true}}}
+{"t":2,"action":"widget.isSupported","args":{"platform":"darwin","packaged":false,"extensionVerified":false,"entitlementVerified":false},"expect":{"status":"ok","observable":{"supported":false,"pollingStarted":false}}}
+{"t":3,"action":"widget.isSupported","args":{"platform":"win32","packaged":true},"expect":{"status":"ok","observable":{"supported":false,"pollingStarted":false}}}
+{"t":4,"action":"widget.isSupported","args":{"platform":"linux","packaged":true},"expect":{"status":"ok","observable":{"supported":false,"pollingStarted":false}}}

@@ -1,0 +1,10 @@
+{
+  "resource": "tickets/tkt_alpha",
+  "holder": {
+    "memberId": "mem_alex",
+    "machineId": "mch_abc123def456"
+  },
+  "acquiredAt": "2026-07-10T12:00:00.000Z",
+  "expiresAt": "2026-07-10T12:01:00.000Z",
+  "ttlSeconds": 60
+}

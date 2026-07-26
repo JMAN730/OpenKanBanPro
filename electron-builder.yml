@@ -1,0 +1,60 @@
+appId: org.openkanban.desktop
+productName: Open Kanban
+artifactName: ${productName}-${version}-${os}-${arch}.${ext}
+
+directories:
+  output: out
+  buildResources: assets
+
+files:
+  - dist/**/*
+  - "!dist/**/*.map"
+  - package.json
+  - LICENSE
+  - NOTICE
+
+asar: true
+asarUnpack:
+  - "**/*.node"
+  - "node_modules/node-pty/prebuilds/**/*"
+# node-pty ships official Node-API prebuilds for every supported platform.
+# Rebuilding them would replace reviewed binaries with host-dependent output.
+npmRebuild: false
+
+electronFuses:
+  runAsNode: false
+  enableCookieEncryption: true
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+  loadBrowserProcessSpecificV8Snapshot: false
+  grantFileProtocolExtraPrivileges: false
+
+protocols:
+  - name: Open Kanban Project Link
+    schemes:
+      - openkanban
+
+win:
+  icon: icon.png
+  target:
+    - nsis
+  executableName: open-kanban
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false
+
+mac:
+  icon: icon.png
+  category: public.app-category.productivity
+  hardenedRuntime: true
+  notarize: true
+  target:
+    - dmg
+    - zip
+
+publish: null

@@ -1,0 +1,11 @@
+{
+  "format": "project-json-snapshot",
+  "version": 1,
+  "projectName": "full-surface",
+  "boardVersion": 8,
+  "tickets": [
+    { "id": "tkt_alpha", "title": "Plan sprint board", "status": "col_doing" },
+    { "id": "tkt_beta", "title": "Blocked follow-up", "status": "col_todo" }
+  ],
+  "note": "Structural stub for the standalone JSON export; this format is not ZIP-wrapped."
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "format": "markdown-bundle",
+  "container": "zip",
+  "sourceFixture": "full-surface",
+  "options": {
+    "scope": "all",
+    "includeAttachments": true,
+    "includeComments": true,
+    "includeBoardMetadata": true
+  },
+  "entryComparison": "set",
+  "entries": [
+    {
+      "path": "index.md",
+      "kind": "markdown-index"
+    },
+    {
+      "path": "tickets/tkt_alpha.md",
+      "kind": "ticket-markdown"
+    },
+    {
+      "path": "tickets/tkt_beta.md",
+      "kind": "ticket-markdown"
+    },
+    {
+      "path": "board.json",
+      "kind": "board-metadata"
+    },
+    {
+      "path": "comments.json",
+      "kind": "comments-by-ticket"
+    },
+    {
+      "path": "attachments/tkt_alpha/notes.txt",
+      "kind": "attachment"
+    }
+  ],
+  "forbiddenEntries": [
+    "attachments/tkt_alpha/comments.json",
+    "attachments/tkt_alpha/activity.jsonl",
+    ".obsidian/"
+  ],
+  "dynamicFieldsNormalized": [
+    "exportedAt",
+    "zipEntryTimestamp"
+  ]
+}

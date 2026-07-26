@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "corpus": "open-kanban-clean-room",
+  "specRefs": [
+    "../project-file-format-spec.md",
+    "../v1-parity-boundary.md",
+    "../product-behavior-inventory.md",
+    "../privileged-boundaries-spec.md",
+    "../terminal-agent-runtime-spec.md",
+    "../inventory-gap-resolution.md"
+  ],
+  "fixtures": [
+    {
+      "id": "minimal-v8",
+      "path": "fixtures/projects/minimal-v8",
+      "class": "canonical",
+      "expectation": "compat",
+      "parity": ["Board load", "Ticket lifecycle (read)", "default columns"]
+    },
+    {
+      "id": "full-surface",
+      "path": "fixtures/projects/full-surface",
+      "class": "canonical+machine-local+projection",
+      "expectation": "compat",
+      "parity": [
+        "Board & Column",
+        "Ticket links/subtasks/attachments",
+        "Members",
+        "Sessions",
+        "Leases",
+        "Conflicts",
+        "Sprints",
+        "Epics",
+        "trash restore"
+      ]
+    },
+    {
+      "id": "board-v6-migrate",
+      "path": "fixtures/projects/board-v6-migrate",
+      "class": "canonical",
+      "expectation": "compat",
+      "parity": ["Board migrations to version 8"]
+    },
+    {
+      "id": "malformed-agents",
+      "path": "fixtures/projects/malformed-agents",
+      "class": "adversarial",
+      "expectation": "secure-divergence",
+      "securityDivergences": ["SD-6"],
+      "parity": ["agents.yaml quarantine", "no auto-exec on open"]
+    },
+    {
+      "id": "security-traversal",
+      "path": "fixtures/projects/security-traversal",
+      "class": "adversarial",
+      "expectation": "secure-divergence",
+      "securityDivergences": ["SD-1", "SD-2", "SD-3"],
+      "parity": ["path confinement", "attachment basename sanitize"]
+    }
+  ],
+  "exports": [
+    {
+      "id": "ticket-alpha-md",
+      "path": "fixtures/exports/tkt_alpha.md",
+      "expectation": "compat",
+      "parity": ["Per-Ticket MD export"]
+    },
+    {
+      "id": "ticket-alpha-json",
+      "path": "fixtures/exports/tkt_alpha.json",
+      "expectation": "compat",
+      "parity": ["Per-Ticket JSON export"]
+    },
+    {
+      "id": "ticket-alpha-yaml",
+      "path": "fixtures/exports/tkt_alpha.yaml",
+      "expectation": "compat",
+      "parity": ["Per-Ticket YAML export"]
+    },
+    {
+      "id": "ticket-alpha-csv",
+      "path": "fixtures/exports/tkt_alpha.csv",
+      "expectation": "compat",
+      "parity": ["Per-Ticket CSV export"]
+    },
+    {
+      "id": "ticket-alpha-txt",
+      "path": "fixtures/exports/tkt_alpha.txt",
+      "expectation": "compat",
+      "parity": ["Per-Ticket TXT export"]
+    },
+    {
+      "id": "project-json-snapshot-stub",
+      "path": "fixtures/exports/project-snapshot.json",
+      "expectation": "compat",
+      "parity": ["Project-wide standalone JSON snapshot"]
+    },
+    {
+      "id": "project-markdown-bundle-layout",
+      "path": "fixtures/exports/markdown-bundle.layout.json",
+      "expectation": "compat",
+      "parity": ["Markdown bundle ZIP entry layout"]
+    },
+    {
+      "id": "project-obsidian-vault-layout",
+      "path": "fixtures/exports/obsidian-vault.layout.json",
+      "expectation": "compat",
+      "parity": ["Obsidian vault ZIP entry layout"]
+    }
+  ],
+  "traces": [
+    {
+      "id": "ticket-lifecycle",
+      "path": "fixtures/traces/ticket-lifecycle.jsonl",
+      "expectation": "compat"
+    },
+    {
+      "id": "link-reciprocal",
+      "path": "fixtures/traces/link-reciprocal.jsonl",
+      "expectation": "compat"
+    },
+    {
+      "id": "conflict-stale-write",
+      "path": "fixtures/traces/conflict-stale-write.jsonl",
+      "expectation": "compat"
+    },
+    {
+      "id": "lease-contention",
+      "path": "fixtures/traces/lease-contention.jsonl",
+      "expectation": "compat"
+    },
+    {
+      "id": "agents-open-no-exec",
+      "path": "fixtures/traces/agents-open-no-exec.jsonl",
+      "expectation": "secure-divergence",
+      "securityDivergences": ["SD-6"]
+    },
+    {
+      "id": "notes-ticket-projection",
+      "path": "fixtures/traces/notes-ticket-projection.jsonl",
+      "expectation": "compat",
+      "parity": ["Notes is a Ticket projection"]
+    },
+    {
+      "id": "companion-cli-v1",
+      "path": "fixtures/traces/companion-cli-v1.jsonl",
+      "expectation": "compat",
+      "parity": ["Companion CLI grammar and exit contract"]
+    },
+    {
+      "id": "icon-suggestion-no-network",
+      "path": "fixtures/traces/icon-suggestion-no-network.jsonl",
+      "expectation": "out",
+      "parity": ["No auto-suggest control or suggestion network"]
+    },
+    {
+      "id": "widget-platform-gate",
+      "path": "fixtures/traces/widget-platform-gate.jsonl",
+      "expectation": "compat",
+      "parity": ["macOS-only widget support"]
+    },
+    {
+      "id": "zen-undo-precision",
+      "path": "fixtures/traces/zen-undo-precision.jsonl",
+      "expectation": "compat",
+      "parity": ["Notes zen scope", "Application/editor undo limits"]
+    }
+  ]
+}

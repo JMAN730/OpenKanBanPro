@@ -1,0 +1,3 @@
+{"t":1,"action":"project.open","args":{"fixture":"full-surface"},"expect":{"status":"ok"}}
+{"t":2,"action":"lease.acquire","args":{"resource":"tickets/tkt_alpha","holder":{"memberId":"mem_alex","machineId":"mch_abc123def456"},"ttlSeconds":60},"expect":{"status":"ok"}}
+{"t":3,"action":"lease.acquire","args":{"resource":"tickets/tkt_alpha","holder":{"memberId":"mem_bot","machineId":"mch_other"},"ttlSeconds":60},"expect":{"status":"rejected","observable":{"reason":"held_by_other"}}}

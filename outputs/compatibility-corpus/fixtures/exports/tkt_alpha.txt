@@ -1,0 +1,12 @@
+Plan sprint board
+Status: col_doing
+Priority: high
+Type: story
+Assignee: mem_alex
+
+Body for the primary synthetic Ticket. Includes a table:
+
+| Step | Owner |
+| --- | --- |
+| Draft | Alex |
+| Review | Bot |

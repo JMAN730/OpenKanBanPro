@@ -1,0 +1,3 @@
+id,title,status,rank,assignee,tags,created,type,priority,startDate,dueDate,sprint,epic
+tkt_alpha,Plan sprint board,col_doing,a0,mem_alex,infra,2026-07-02,story,high,2026-07-02,2026-07-12,spr_1,epc_platform
+tkt_beta,Blocked follow-up,col_todo,a0,mem_bot,docs,2026-07-03,task,medium,,,,

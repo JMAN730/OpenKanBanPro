@@ -1,0 +1,3 @@
+{"t":1,"action":"project.open","args":{"fixture":"full-surface"},"expect":{"status":"ok"}}
+{"t":2,"action":"ticket.link.add","args":{"from":"tkt_alpha","to":"tkt_beta","type":"relates_to"},"expect":{"status":"ok","observable":{"forward":{"targetId":"tkt_beta","type":"relates_to"},"inverse":{"targetId":"tkt_alpha","type":"relates_to","isInverse":true}}}}
+{"t":3,"action":"ticket.link.remove","args":{"from":"tkt_alpha","to":"tkt_beta","type":"relates_to"},"expect":{"status":"ok","observable":{"forwardAbsent":true,"inverseAbsent":true}}}

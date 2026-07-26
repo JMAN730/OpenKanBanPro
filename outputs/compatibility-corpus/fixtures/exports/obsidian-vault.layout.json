@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "format": "obsidian-vault",
+  "container": "zip",
+  "sourceFixture": "full-surface",
+  "options": {
+    "scope": "all",
+    "includeAttachments": true,
+    "includeComments": true
+  },
+  "entryComparison": "set",
+  "entries": [
+    {
+      "path": "Epics/platform/tkt_alpha-plan-sprint-board.md",
+      "kind": "ticket-note"
+    },
+    {
+      "path": "Tickets/tkt_beta-blocked-follow-up.md",
+      "kind": "ticket-note"
+    },
+    {
+      "path": "Epics/platform/_index.md",
+      "kind": "epic-index"
+    },
+    {
+      "path": "Sprints/sprint-one/_index.md",
+      "kind": "sprint-index"
+    },
+    {
+      "path": "attachments/tkt_alpha/notes.txt",
+      "kind": "attachment"
+    }
+  ],
+  "forbiddenEntries": [
+    ".obsidian/",
+    "comments.json",
+    "board.json",
+    "attachments/tkt_alpha/comments.json",
+    "attachments/tkt_alpha/activity.jsonl"
+  ],
+  "dynamicFieldsNormalized": [
+    "exportedAt",
+    "zipEntryTimestamp"
+  ]
+}

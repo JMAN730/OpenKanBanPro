@@ -1,0 +1,91 @@
+{
+  "version": 8,
+  "columns": [
+    { "id": "col_backlog", "name": "Backlog", "order": 0, "color": "#6B7280" },
+    { "id": "col_todo", "name": "Todo", "order": 1, "color": "#3B82F6" },
+    { "id": "col_doing", "name": "Doing", "order": 2, "color": "#F59E0B" },
+    { "id": "col_done", "name": "Done", "order": 3, "color": "#10B981" }
+  ],
+  "tagColors": {},
+  "fieldDefinitions": [
+    {
+      "id": "fld_priority",
+      "yamlKey": "priority",
+      "name": "Priority",
+      "dataType": "dropdown",
+      "builtIn": true,
+      "order": 0,
+      "visible": true,
+      "showOnCard": true,
+      "options": ["none", "low", "medium", "high", "critical"],
+      "defaultValue": "none",
+      "scope": "global"
+    },
+    {
+      "id": "fld_type",
+      "yamlKey": "type",
+      "name": "Type",
+      "dataType": "dropdown",
+      "builtIn": true,
+      "order": 1,
+      "visible": true,
+      "showOnCard": true,
+      "options": ["task", "bug", "feature", "story", "spike"],
+      "defaultValue": "task",
+      "scope": "global"
+    },
+    {
+      "id": "fld_assignee",
+      "yamlKey": "assignee",
+      "name": "Assignee",
+      "dataType": "dropdown",
+      "builtIn": true,
+      "order": 2,
+      "visible": true,
+      "showOnCard": true,
+      "options": [],
+      "scope": "global"
+    },
+    {
+      "id": "fld_start",
+      "yamlKey": "startDate",
+      "name": "Start date",
+      "dataType": "date",
+      "builtIn": true,
+      "order": 2.5,
+      "visible": true,
+      "showOnCard": true,
+      "scope": "global"
+    },
+    {
+      "id": "fld_due",
+      "yamlKey": "dueDate",
+      "name": "Due date",
+      "dataType": "date",
+      "builtIn": true,
+      "order": 3,
+      "visible": true,
+      "showOnCard": true,
+      "scope": "global"
+    },
+    {
+      "id": "fld_tags",
+      "yamlKey": "tags",
+      "name": "Tags",
+      "dataType": "tags",
+      "builtIn": true,
+      "order": 4,
+      "visible": true,
+      "showOnCard": true,
+      "scope": "global"
+    }
+  ],
+  "displaySettings": {},
+  "sprints": [],
+  "epics": [],
+  "ganttConfig": {
+    "scheduleMode": "field_mapping",
+    "startFieldYamlKey": "__created",
+    "endFieldYamlKey": "dueDate"
+  }
+}

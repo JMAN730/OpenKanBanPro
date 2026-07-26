@@ -1,0 +1,16 @@
+{
+  "protocolVersion": 1,
+  "sessionId": "sess_demo",
+  "ticketId": "tkt_alpha",
+  "kind": "ticket-bound",
+  "memberId": "mem_bot",
+  "runtimeId": "claude",
+  "profileId": null,
+  "lastActivityAt": "2026-07-08T10:05:00.000Z",
+  "cwd": ".",
+  "cols": 120,
+  "rows": 40,
+  "env": {
+    "TERM": "xterm-256color"
+  }
+}

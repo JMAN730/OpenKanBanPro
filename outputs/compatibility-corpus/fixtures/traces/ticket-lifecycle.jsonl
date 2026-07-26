@@ -1,0 +1,5 @@
+{"t":1,"action":"project.open","args":{"fixture":"minimal-v8"},"expect":{"status":"ok","observable":{"board.version":8,"ticketCount":1}}}
+{"t":2,"action":"ticket.create","args":{"id":"tkt_new","title":"Fresh work","status":"col_backlog"},"expect":{"status":"ok","observable":{"ticketExists":"tkt_new","status":"col_backlog"}}}
+{"t":3,"action":"ticket.move","args":{"id":"tkt_new","status":"col_todo","rankBetween":["","a0"]},"expect":{"status":"ok","observable":{"status":"col_todo"}}}
+{"t":4,"action":"ticket.softDelete","args":{"id":"tkt_new"},"expect":{"status":"ok","observable":{"inTrash":"tkt_new","activeMissing":true}}}
+{"t":5,"action":"ticket.restore","args":{"id":"tkt_new"},"expect":{"status":"ok","observable":{"activeExists":"tkt_new","trashMissing":true}}}

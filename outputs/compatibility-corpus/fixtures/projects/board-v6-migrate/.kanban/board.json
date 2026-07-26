@@ -1,0 +1,12 @@
+{
+  "version": 6,
+  "columns": [
+    { "id": "col_backlog", "name": "Backlog", "order": 0 },
+    { "id": "col_todo", "name": "Todo", "order": 1 },
+    { "id": "col_doing", "name": "Doing", "order": 2 },
+    { "id": "col_done", "name": "Done", "order": 3 }
+  ],
+  "tagColors": {},
+  "fieldDefinitions": [],
+  "displaySettings": {}
+}

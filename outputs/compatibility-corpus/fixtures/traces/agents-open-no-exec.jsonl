@@ -1,0 +1,2 @@
+{"t":1,"action":"project.open","args":{"fixture":"malformed-agents"},"expect":{"status":"ok","observable":{"agentsRegistry":"disabled","quarantineLogAppended":true,"agentsYamlUnchanged":true}}}
+{"t":2,"action":"agents.autoExecOnOpen","args":{},"expect":{"status":"secure-divergence","observable":{"ptySpawnCount":0,"note":"SD-6: bindings must not auto-exec; operator confirmation required"}}}

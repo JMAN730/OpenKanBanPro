@@ -1,0 +1,19 @@
+{
+  "protocolVersion": 1,
+  "sessionId": "sess_demo",
+  "ticketId": "tkt_alpha",
+  "kind": "ticket-bound",
+  "projectId": "full-surface",
+  "memberId": "mem_bot",
+  "runtimeId": "claude",
+  "profileId": null,
+  "label": "Corpus session",
+  "command": "claude",
+  "args": [],
+  "startedAt": "2026-07-08T10:00:00.000Z",
+  "lastActivityAt": "2026-07-08T10:05:00.000Z",
+  "closedAt": null,
+  "exitCode": null,
+  "state": "open",
+  "pinned": false
+}

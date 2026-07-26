@@ -1,0 +1,17 @@
+{
+  "id": "mch_abc123def456",
+  "hostname": "corpus-host",
+  "platform": "win32",
+  "arch": "x64",
+  "owner": "mem_alex",
+  "tailscale": null,
+  "capabilities": {
+    "memoryGb": 16,
+    "cpuCores": 8,
+    "docker": false,
+    "wasmtime": false
+  },
+  "labels": ["dev"],
+  "createdAt": "2026-07-01T08:00:00.000Z",
+  "lastSeenAt": "2026-07-10T12:00:00.000Z"
+}

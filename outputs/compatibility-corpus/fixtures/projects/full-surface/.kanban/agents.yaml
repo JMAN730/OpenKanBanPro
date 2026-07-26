@@ -1,0 +1,13 @@
+version: 1
+tier1Recognised:
+  - id: claude
+    label: Claude Code
+tier2Frameworks: []
+tier3Custom: []
+memberBindings:
+  - memberId: mem_bot
+    runtimeId: claude
+    argv:
+      - claude
+    cwd: .
+syncRules: []

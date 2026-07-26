@@ -1,0 +1,15 @@
+Open Kanban
+Copyright 2026 Open Kanban contributors
+
+This product includes software developed by the Open Kanban contributors.
+
+Browser compatibility data from caniuse-lite is licensed under CC-BY-4.0:
+https://github.com/browserslist/caniuse-lite
+
+SPDX exception identifiers from spdx-exceptions are licensed under CC-BY-3.0:
+https://github.com/kemitchell/spdx-exceptions.json.js
+Third-party notices are generated from the dependency lockfile for each
+release and accompany the release artifacts.
+
+Open Kanban is an independently authored clean-room implementation. It is not
+affiliated with or endorsed by the vendor of any reference product.

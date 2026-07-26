@@ -1,0 +1,3 @@
+version: 1
+this is: [not: valid: yaml: {{{
+memberBindings: oops

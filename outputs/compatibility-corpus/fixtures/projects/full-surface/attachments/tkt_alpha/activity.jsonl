@@ -1,0 +1,2 @@
+{"timestamp":"2026-07-04T09:00:00.000Z","action":"comment.added","actorId":"mem_alex","field":null}
+{"timestamp":"2026-07-05T12:00:00.000Z","action":"status.changed","actorId":"mem_alex","field":"status","oldValue":"col_todo","newValue":"col_doing"}

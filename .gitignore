@@ -1,0 +1,46 @@
+# Dependencies and generated output
+node_modules/
+dist/
+out/
+coverage/
+artifacts/
+.vite/
+
+# Test output
+playwright-report/
+test-results/
+*.lcov
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.cer
+*.key
+
+# Runtime output
+*.log
+npm-debug.log*
+.open-kanban/
+
+# Quarantined clean-room reference material must never be committed.
+work/recovered/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+
+# Local agent scratch noise
+.scratch/*.txt
+.scratch/tsc-errors.txt
+undefined/
+

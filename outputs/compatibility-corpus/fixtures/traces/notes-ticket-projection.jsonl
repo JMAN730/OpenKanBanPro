@@ -1,0 +1,5 @@
+{"t":1,"action":"project.open","args":{"fixture":"full-surface"},"expect":{"status":"ok","observable":{"ticketCount":2}}}
+{"t":2,"action":"view.open","args":{"view":"notes"},"expect":{"status":"ok","observable":{"entityKind":"ticket","visibleIds":["tkt_alpha","tkt_beta"],"dedicatedNoteStore":false}}}
+{"t":3,"action":"notes.create","args":{"id":"tkt_note","title":"Synthetic research note","defaultColumnId":"col_backlog"},"expect":{"status":"ok","observable":{"ticketExists":"tkt_note","status":"col_backlog","noteDiscriminatorAbsent":true}}}
+{"t":4,"action":"notes.edit","args":{"id":"tkt_note","body":"Independent synthetic note body."},"expect":{"status":"ok","observable":{"ticketBody":"Independent synthetic note body.","boardSeesUpdate":true}}}
+{"t":5,"action":"notes.delete","args":{"id":"tkt_note"},"expect":{"status":"ok","observable":{"activeMissing":true,"inTrash":"tkt_note"}}}

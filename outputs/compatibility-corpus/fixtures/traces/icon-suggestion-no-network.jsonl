@@ -1,0 +1,5 @@
+{"t":1,"action":"network.monitor.start","args":{"scope":"icon-picker"},"expect":{"status":"ok","observable":{"requestCount":0}}}
+{"t":2,"action":"iconPicker.open","args":{"ticketId":"tkt_alpha"},"expect":{"status":"ok","observable":{"manualLibrarySearch":true,"autoSuggestControl":false}}}
+{"t":3,"action":"iconPicker.search","args":{"query":"synthetic"},"expect":{"status":"ok","observable":{"source":"bundled-catalog","suggestionNetworkRequests":0}}}
+{"t":4,"action":"icon.bulkEdit.open","args":{"ticketIds":["tkt_alpha","tkt_beta"]},"expect":{"status":"ok","observable":{"autoSuggestControl":false,"suggestionNetworkRequests":0}}}
+{"t":5,"action":"icon.autoSuggest","args":{"ticketId":"tkt_alpha"},"expect":{"status":"rejected","observable":{"errorCode":"FEATURE_NOT_AVAILABLE","suggestionNetworkRequests":0}}}
