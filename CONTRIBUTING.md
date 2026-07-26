@@ -6,9 +6,7 @@ Certificate of Origin 1.1.
 
 ## Before contributing
 
-- Do not submit recovered, decompiled, disassembled, copied, or translated
-  proprietary source, strings, screenshots, icons, fonts, tests, fixtures, or
-  trade dress.
+
 - Do not use the quarantined `work/recovered/` tree as an implementation
   source. Behavioral facts may be recorded in independently written
   specifications and synthetic black-box tests.
