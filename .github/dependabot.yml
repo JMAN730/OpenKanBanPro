@@ -6,6 +6,12 @@ updates:
       interval: weekly
     open-pull-requests-limit: 5
     versioning-strategy: increase
+    ignore:
+      # eslint-plugin-jsx-a11y@6 peers eslint ^9 only; wait for a11y ESLint 10 support
+      - dependency-name: eslint
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@eslint/js"
+        update-types: ["version-update:semver-major"]
     groups:
       development-tooling:
         dependency-type: development
