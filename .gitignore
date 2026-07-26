@@ -29,6 +29,13 @@ npm-debug.log*
 # Quarantined clean-room reference material must never be committed.
 work/recovered/
 
+# Local reconstruction / agent working notes (not part of the published product)
+.scratch/
+CONTEXT.md
+docs/agents/
+outputs/*.md
+undefined/
+
 # Editor and operating-system files
 .DS_Store
 Thumbs.db
@@ -37,10 +44,4 @@ Desktop.ini
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
-
-
-# Local agent scratch noise (keep Wayfinder map/issues)
-.scratch/*.txt
-.scratch/*.json
-undefined/
 
