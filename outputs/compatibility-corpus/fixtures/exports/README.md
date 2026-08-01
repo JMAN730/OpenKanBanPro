@@ -68,8 +68,7 @@ Mapping notes (see `project-csv.ts`):
 
 `markdown-bundle.layout.json` and `obsidian-vault.layout.json` describe the
 normalized entry **set** (paths + kinds), not exact bytes; ZIP entry order
-and timestamps are not a compatibility surface (per
-`../../../inventory-gap-resolution.md` §3.4). `exports-project-layouts.test.ts`
+and timestamps are not a compatibility surface. `exports-project-layouts.test.ts`
 builds both archives from `full-surface` via `exportProject` and asserts the
 entry set, forbidden entries, and path-safety invariants.
 

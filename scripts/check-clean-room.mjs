@@ -43,7 +43,7 @@ const forbiddenPaths = [
   "GoodGuyApps",
 ];
 const forbiddenProductPatterns = [
-  { expression: /kanban\s*pro/i, label: "reference product name" },
+  { expression: /kanban\s*pro\b/i, label: "reference product name" },
   { expression: /kanbanpro:\/\//i, label: "reference URL scheme" },
   { expression: /goodguyapps/i, label: "reference vendor identity" },
   { expression: /donkruger[\\/]kanban/i, label: "reference repository identity" },

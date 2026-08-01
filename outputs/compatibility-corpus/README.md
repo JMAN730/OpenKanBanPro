@@ -13,9 +13,9 @@ node outputs/compatibility-corpus/tools/validate-fixtures.mjs
 npm run corpus:validate
 ```
 
-Validator checks MANIFEST paths exist and seed Projects satisfy structural invariants from the format spec. Not a product test suite.
+Validator checks manifest paths and seed Project structural invariants. It is
+not a product test suite.
 
 The export fixtures include normalized entry-set contracts for the Markdown bundle
-and Obsidian vault. The trace set also locks the resolved Notes, companion CLI,
-icon-network, widget-platform, zen, and undo decisions from
-[`../inventory-gap-resolution.md`](../inventory-gap-resolution.md).
+and Obsidian vault. The trace set also locks the Notes, companion CLI,
+icon-network, widget-platform, zen, and undo behaviors represented by the corpus.

@@ -7,8 +7,8 @@ Local-first desktop kanban. Your board lives in a folder of Markdown and JSON fi
 **Requirements:** Node.js 24.14+, npm 11+, Windows or macOS.
 
 ```bash
-git clone https://github.com/JMAN730/OpenKanBanPro.git
-cd OpenKanBanPro
+git clone <your-clone-url>
+cd open-kanban
 npm install
 npm start
 ```

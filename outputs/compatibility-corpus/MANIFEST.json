@@ -1,14 +1,6 @@
 {
   "version": 1,
   "corpus": "open-kanban-clean-room",
-  "specRefs": [
-    "../project-file-format-spec.md",
-    "../v1-parity-boundary.md",
-    "../product-behavior-inventory.md",
-    "../privileged-boundaries-spec.md",
-    "../terminal-agent-runtime-spec.md",
-    "../inventory-gap-resolution.md"
-  ],
   "fixtures": [
     {
       "id": "minimal-v8",
